@@ -1,0 +1,22 @@
+h1{
+    text-align: center;
+    color: blue;
+}
+h2{
+    text-align: left;
+    color: aqua;
+}
+
+article{
+    background-color: white;
+    margin: 20px;
+    padding: 15px;
+    border-radius: 12px;
+}
+body{
+    background-color:blanchedalmond;
+}
+footer{
+    text-align: center;
+    color: gray;
+}
